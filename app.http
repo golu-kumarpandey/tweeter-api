@@ -1,0 +1,87 @@
+
+### 
+GET http://localhost:3000/tweets-user
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc3NjMxOTU1N30.fBxwoxHVrtlhNADf6ZLpOJPY97rNlxmH9OV5TLxG1S4
+
+GET http://localhost:3000/users
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc3NjMxOTU1N30.fBxwoxHVrtlhNADf6ZLpOJPY97rNlxmH9OV5TLxG1S4
+
+
+GET http://localhost:3000/follower
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc3NjMxOTU1N30.fBxwoxHVrtlhNADf6ZLpOJPY97rNlxmH9OV5TLxG1S4
+
+GET http://localhost:3000/reply
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc3NjMxOTU1N30.fBxwoxHVrtlhNADf6ZLpOJPY97rNlxmH9OV5TLxG1S4
+
+GET http://localhost:3000/reply
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc3NjMxOTU1N30.fBxwoxHVrtlhNADf6ZLpOJPY97rNlxmH9OV5TLxG1S4
+
+
+
+###
+POST http://localhost:3000/register/ 
+Content-Type : application/json 
+
+{
+  "username": "sherlock_holems",
+  "password": "sherlocked",
+  "name": "Adam Richard",
+  "gender": "male"
+}
+
+### 
+POST http://localhost:3000/login/
+Content-Type : application/json 
+
+{
+  "username": "narendramodi",
+  "password": "narendra@1122"
+}
+
+PUT http://localhost:3000/change-password 
+Content-Type : application/json 
+
+{
+  "username": "narendramodi",
+  "password": "narendra@1122"
+}
+
+### 
+GET http://localhost:3000/user/tweets/feed/ 
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc3NjMxOTU1N30.fBxwoxHVrtlhNADf6ZLpOJPY97rNlxmH9OV5TLxG1S4
+
+get user followrs
+
+GET http://localhost:3000/user/followers/
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc3NjMxOTU1N30.fBxwoxHVrtlhNADf6ZLpOJPY97rNlxmH9OV5TLxG1S4
+
+GET http://localhost:3000/tweets/4/
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc3NjMxOTU1N30.fBxwoxHVrtlhNADf6ZLpOJPY97rNlxmH9OV5TLxG1S4
+
+GET http://localhost:3000/tweets/4/likes/
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc3NjMxOTU1N30.fBxwoxHVrtlhNADf6ZLpOJPY97rNlxmH9OV5TLxG1S4
+
+GET http://localhost:3000/tweets/4/replies/
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc3NjMxOTU1N30.fBxwoxHVrtlhNADf6ZLpOJPY97rNlxmH9OV5TLxG1S4 
+
+
+GET http://localhost:3000/user/tweets/
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc3NjMxOTU1N30.fBxwoxHVrtlhNADf6ZLpOJPY97rNlxmH9OV5TLxG1S4 
+
+GET http://localhost:3000/user/tweets/
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc3NjMxOTU1N30.fBxwoxHVrtlhNADf6ZLpOJPY97rNlxmH9OV5TLxG1S4 
+
+
+POST http://localhost:3000/user/tweets/
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc3NjMxOTU1N30.fBxwoxHVrtlhNADf6ZLpOJPY97rNlxmH9OV5TLxG1S4 
+Content-Type : application/json 
+
+{
+   "tweet": "The Mornings..."
+}
+
+DELETE http://localhost:3000/tweets/17/
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc3NjM2NTE4Mn0.UJAYScOD-rAL6RCK0FNpVc5Ay-jep0e1wCiPhW3hhcM 
+
+
+
